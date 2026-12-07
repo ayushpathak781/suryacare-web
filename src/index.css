@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: 'SuryaRupee';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src:
+    url('./assets/surya-rupee.woff2') format('woff2'),
+    local('Segoe UI'),
+    local('Roboto'),
+    local('Arial');
+  unicode-range: U+20B9;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #FAF9F6;
+    color: #14171A;
+  }
+}

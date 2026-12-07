@@ -1,0 +1,81 @@
+import forms from '@tailwindcss/forms'
+
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'],
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'solar-amber': '#D97706',
+        'solar-amber-hover': '#B56100',
+        'solar-amber-tint': '#FFEDE3',
+        'forest-green': '#15803D',
+        'forest-green-tint': '#ECFDF3',
+        'border-hairline': '#E6E4DD',
+        'error-red': '#BA1A1A',
+        'light-primary': '#D97706',
+        'light-on-primary': '#14171A',
+        'light-secondary': '#15803D',
+        'light-on-secondary': '#FFFFFF',
+        'light-surface': '#FAF9F6',
+        'light-on-surface': '#14171A',
+        'light-surface-card': '#FFFFFF',
+        'light-surface-muted': '#F3F1EC',
+        'light-on-surface-variant': '#575E66',
+        'light-outline': '#E6E4DD',
+      },
+      borderRadius: {
+        sm: '4px',
+        DEFAULT: '8px',
+        md: '12px',
+        lg: '16px',
+        full: '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'card-pad': '32px',
+        'section-gap': '120px',
+        'page-margin': '40px',
+      },
+      fontFamily: {
+        display: ['"SuryaRupee"', '"Gelasio"', 'serif'],
+        headline: ['"SuryaRupee"', '"Gelasio"', 'serif'],
+        title: ['"SuryaRupee"', '"PT Sans"', 'sans-serif'],
+        body: ['"SuryaRupee"', '"PT Sans"', 'sans-serif'],
+        label: ['"SuryaRupee"', '"PT Sans"', 'sans-serif'],
+        mono: ['"SuryaRupee"', '"PT Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-1.2px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.8px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '700' }],
+        'mono-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'mono-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'mono-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+      },
+    },
+  },
+  plugins: [forms],
+}
